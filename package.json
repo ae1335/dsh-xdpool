@@ -83,11 +83,11 @@
     "@deepseek-ai/dsh-typert-protocol": "0.1.5-rc.3",
     "@deepseek-ai/dsh-util-crypto": "0.1.5-rc.3",
     "@deepseek-ai/dsh-util-values": "0.1.5-rc.3",
-    "@deepseek-ai/schemastery": "3.19.0",
-    "zod": "4.5.4"
+    "@deepseek-ai/schemastery": "3.20.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.0.2",
+    "@deepseek-ai/cordis": "4.2.1",
     "@deepseek-ai/dsh-attachment": "0.1.5-rc.2",
     "@deepseek-ai/dsh-authorization": "0.1.5-rc.2",
     "@deepseek-ai/dsh-brand": "0.1.5-rc.2",
@@ -106,16 +106,16 @@
     "@deepseek-ai/dsh-session": "0.1.5-rc.2",
     "@deepseek-ai/dsh-settings": "0.1.5-rc.2",
     "@deepseek-ai/dsh-timeout": "0.1.5-rc.2",
-    "@deepseek-ai/schemastery": "3.19.0",
+    "@deepseek-ai/schemastery": "3.20.1",
     "@earendil-works/pi-ai": "0.85.1",
-    "@types/node": "^26.4.1",
+    "@types/node": "^26.6.12",
     "@types/react": "~18.3.31",
     "@types/react-dom": "~18.3.0",
     "react": "^18.2.0",
-    "tsdown": "^0.23.0",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
-    "vite": "8.3.0",
-    "vitest": "^5.0.0"
+    "vite": "8.4.4",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1-rc.1",
